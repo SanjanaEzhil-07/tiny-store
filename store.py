@@ -20,7 +20,7 @@ def cart_total(cart):
 
 def apply_discount(total, code):
     if code == "SALE10":
-        return round(total * 10/100)
+        return round(total * 0.9,2)
     return total
 
 
