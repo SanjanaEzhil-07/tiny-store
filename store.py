@@ -3,8 +3,7 @@ PRODUCTS = [
     {"title": "Ball Pen (blue)", "price": 25, "in_stock": True},
     {"title": "Sketch Pen Set", "price": 199, "in_stock": False},
     {"title": "Geometry Box", "price": 250, "in_stock": True},
-    {"title": "Headphones", "price": 450, "in_stock": True}
-
+    {"title": "laptop", "price": 45000, "in_stock": True},
 ]
 
 
