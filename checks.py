@@ -14,8 +14,8 @@ def check(name, condition):
 
 
 check(
-    "four products, each with title, price and in_stock",
-    len(store.PRODUCTS) == 4
+    "five products, each with title, price and in_stock",
+    len(store.PRODUCTS) == 5
     and all(
         "title" in product and "price" in product and "in_stock" in product
         for product in store.PRODUCTS
